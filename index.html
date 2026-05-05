@@ -1,11 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <style>
+        body{
+            margin:0;
+        }
+        #nav{
+            background-color: blue;
+            display: flex;
+            color: white;
+            align-items: center;
+            padding-inline: 2rem;
+            padding: auto;
+            height: 10vh;
+            gap: 2rem;
+            justify-content: space-between;
+        }
+        #nav ul{
+            color: white;
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        #nav ul a{
+            text-decoration: none;
+            color: white;
+        }
+        .bland{
+            font-weight: 800;
+            color: rgb(209, 196, 221);
+            font-size: x-large;
+        }
+        #main{
+            height: 80vh;
+        }
+
+        #footer{
+            height: 10vh;
+            background-color: blue;
+            color: white;
+        }
+    </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-    <h2>hello word</h2>
+    <div id="nav">
+        <div class="bland">G. Viollet</div>
+        <ul>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">Home</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">About</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">Contact</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">FAQs</a></li>
+
+        </ul>
+    </div>
+    <div id="main">
+        <div>
+            <div id="hero-content">Hero content</div>
+            <div id="hero-image"> Hero image</div>
+        </div>
+    </div>
+    <div id="footer">footer</div>
 </body>
 </html>
